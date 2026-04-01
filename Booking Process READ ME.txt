@@ -1,0 +1,19 @@
+Booking Process
+Follow these steps to complete a booking:
+
+1.Click the “Book Appointment” button to begin.
+
+2.Select the desired service from the available options.
+
+3.Choose a preferred hairstylist.
+
+4.Provide any additional details relevant to your appointment.
+
+5.Select a suitable date and time.
+
+6.Enter your personal information.
+
+7.Review your booking details and apply a voucher code (if available).
+
+8.Proceed to checkout to confirm your booking.
+

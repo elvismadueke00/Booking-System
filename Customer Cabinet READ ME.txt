@@ -1,0 +1,9 @@
+Manage your bookings through the Customer Cabinet:
+
+1. View your booking summary.
+2. Navigate to the Customer Cabinet
+3.Check the status of your booking (e.g. approved or pending).
+4. Choose an action:
+	Add the appointment to your calendar
+	Reschedule the booking 
+	Cancel the appointment
